@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Über mich... und andere Dinge:]</title>
+    <meta
+      name="description"
+      content="Hallo! Das ist meine erste eigene Webseite."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body id="top">
+    <!-- Für Tastatur (Tab): direkt zum Inhalt springen -->
+    <a class="skip-link" href="#start">Zum Inhalt springen</a>
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="kicker">Hi! Ich bin</p>
+
+        <!-- ✅ ÄNDERE HIER: Deinen Namen -->
+        <h1>
+          Cilia
+          <!-- ❌ Hier nichts ändern! Das Emoji wird im JavaScript gesetzt (weiter unten im <script>) -->
+          <span class="wave" id="nameEmoji" aria-hidden="true">❌</span>
+        </h1>
+
+        <div class="sub">
+          <p>Willkommen auf meiner coolen eigenen Webseite. Hier geht es um:</p>
+          <ul>
+            <li>Mich😜</li>
+            <li>Warum ein Alpaka in unserem Garten sehr praktisch wäre...</li>
+          </ul>
+        </div>
+
+        <nav class="hero-nav" aria-label="Seitennavigation">
+          <a class="pill" href="#ueber-mich">Über mich</a>
+          <a class="pill" href="#mochte-ich">Meine Hobbys</a>
+          <a class="pill" href="#lieblings-emoji">Alpaka: Ja oder Nein?</a>
+          <a class="pill" href="#projekte">Fazit</a>
+          <a class="pill" href="#bilder">Bilder</a>
+        </nav>
+
+        <p class="hero-cta">
+          <a class="btn btn-hero" href="#ueber-mich">Los geht’s 🔜</a>
+        </p>
+      </div>
+    </header>
+
+    <main id="start" class="container">
+      <!-- ÜBER MICH -->
+      <section id="ueber-mich" class="section">
+        <h2 class="section-title">Über mich🤓</h2>
+
+        <!-- ✅ ÄNDERE HIER: Deinen Text -->
+        <p class="lead">
+          Hey! Ich bin Cilia. Ich gehe in die 8. Klasse und mag Tiere, vor allem
+          <em>Pferde, Katzen, Alpakas und Schafe.</em> Vor ungefähr 3 Jahren kam
+          ich auf die Idee, dass ein Tier in unserem Garten sehr sinnvoll wäre.
+          Erst wollte ich ein Alpakka, dann ein Schaf und schließlich ein Pferd
+          bzw. ein Shettland-Pony. Zurzeit tendiere ich eher zum
+          <strong>Alpaka</strong>🦙 oder zum <strong>Shettland-Pony</strong>🐎.
+          Im Verlauf dieser Website werde ich erklären wie man ein Tier im
+          Garten zu versorgen hat.
+        </p>
+
+        <div class="sticker-grid">
+          <figure class="sticker tilt-l">
+            <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+            <img src="bilder/katzen 2.webp" alt="Zwei Katzen, die kämpfen." />
+            <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+            <figcaption>Ich habe 2 Katzen😸</figcaption>
+          </figure>
+
+          <figure class="sticker tilt-r">
+            <img src="bilder/backen.webp" alt="3 Mädchen, die backen" />
+            <figcaption>Außerdem backe ich sehr gerne😋</figcaption>
+          </figure>
+        </div>
+
+        <p class="helper">
+          <strong
+            >Wenn ihr mehr über meine Hobbys erfahren wollt, lest gerne
+            weiter...👉</strong
+          >
+        </p>
+      </section>
+
+      <!-- WAS ICH MAG -->
+      <section id="mochte-ich" class="section">
+        <h2 class="section-title">Meine Hobbys</h2>
+
+        <!-- ✅ ÄNDERE HIER: Deine Lieblingsliste -->
+        <ul class="chip-list" aria-label="Meine Lieblingsdinge">
+          <li>🏇🏻 Reiten</li>
+          <li>🤸 Tanzen</li>
+          <li>🎵 Singen</li>
+          <li>🎸 Gitarre spielen</li>
+          <li>📔 Lesen</li>
+          <li>💅 Meine Freunde</li>
+          <li>🍪 Backen</li>
+          <li>⛸️ Im Winter- Eislaufen</li>
+        </ul>
+
+        <p>
+          👉<strong
+            >Im nächsten Teil zeige ich dir, was ein Alpaka im Garten so
+            braucht...</strong
+          >
+        </p>
+      </section>
+
+      <!-- LIEBLINGS-EMOJI -->
+      <section id="lieblings-emoji" class="section">
+        <h2 class="section-title"></h2>
+
+        <div class="special">
+          <div class="special-inner">
+            <p class="special-kicker">Alpaka im Garten- Ja oder Nein?</p>
+
+            <!-- ❌ Hier nichts ändern! Das Emoji wird im JavaScript gesetzt (weiter unten im <script>) -->
+            <div
+              class="special-emoji"
+              id="favEmoji"
+              aria-label="Lieblings-Emoji"
+            >
+              ❌
+            </div>
+
+            <button class="btn btn-rain" type="button" id="rainBtn">
+              Klicke für viele Pferde👇
+            </button>
+
+            <p class="special-hint">
+              <em
+                ><strong>Das braucht ein Alpaka:</strong> <br />Um ein Alpaka im
+                Garten halten zu dürfen, braucht man eine Baugenehmigung. Eine
+                Checkliste zur Pferdehaltung findest du
+                <a
+                  href="https://www.my-landimmo.de/blogartikel/details/pferdehaltung-erlaubt-das-muessen-kaeufer-verkaeufer-wissen.html#:~:text=%E2%80%9EPferdehaltung%20ist%20im%20Au%C3%9Fenbereich%20immer,Baugenehmigung%20erforderlich%20%E2%80%93%20selbst%20im%20Au%C3%9Fenbereich."
+                  >hier.</a
+                >
+                Außerdem bringt es viele
+                <strong>Vorteile ein Alpaka im Garten zu haben:</strong>
+                <ul class="links">
+                  <li>
+                    Können das ganze Jahr im Freien leben (brauchen lediglich
+                    einen Unterstand zum Schutz vor Regen)
+                  </li>
+                  <li>
+                    freundliche, neugierige Tiere, die -im Gegensatz zu Lamas-
+                    selten spucken
+                  </li>
+                  <li>
+                    einfacher Speiseplan (nur hochwertiges Heu/Gras, ausreichend
+                    Wasser und einen Mineralblock für den Nährstoffbedarf)
+                  </li>
+                </ul>
+                <strong
+                  >Punkte die eher von einem Garten Alpaka abraten:</strong
+                >
+                <ul class="links">
+                  <li>müssen mind. zu zweit gehalten werden (1000m² Platz)</li>
+                  <li>sind Distanztiere und mögen keinen Körperkontakt</li>
+                  <li>
+                    essen täglich ca. 5% ihres Körpergewichts (zwischen
+                    2,5kg-3,5kg je nach größe und Gewicht)
+                  </li>
+                </ul>
+              </em>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJEKTE -->
+      <section id="projekte" class="section">
+        <h2 class="section-title">Fazit</h2>
+
+        <p class="lead">
+          Ich habe im vorherigen Verlauf Gründe aufgeführt, die für und gegen
+          die Anschaffung eines Alpakas aussagen. Das sind die Schlüsse, die ich
+          persönlich daraus gezogen habe...👇
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Alpaka im Garten?- Eher nicht😔</h3>
+            <p>
+              ES sprechen überzeugende Gründe gegen das halten von Alpakas im
+              Garten...
+            </p>
+            <span class="badge">💔</span>
+          </article>
+
+          <article class="card">
+            <h3>Möchte ich trotzdem Eins?- Ja!</h3>
+            <p>
+              Alpakas sind süße, liebenswerte Tiere. Selber welche zu halten
+              wäre voll toll.
+            </p>
+            <span class="badge">😘</span>
+          </article>
+
+          <article class="card">
+            <h3>Also: Was tun?</h3>
+            <p>
+              Antwort: Wenn ich ✨<em>groß</em>✨ bin werde ich auf einem Hof
+              mit Alpakas, Shetland-Ponys, Schafen und Pferden eröffnen!😝🌟
+            </p>
+            <span class="badge">💭</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="bilder" class="section"></section>
+
+      <h2 class="section-title">Bilder</h2>
+      <div class="sticker-grid">
+        <figure class="sticker tilt-l">
+          <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+          <img src="bilder/cats.jpg" alt="Meine Katzen" />
+          <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+          <figcaption>Meine Katzen😸</figcaption>
+        </figure>
+
+        <figure class="sticker tilt-r">
+          <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+          <img src="bilder/backen.jpg" alt="Eine Waffel mit Obst" />
+          <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+          <figcaption>Eine gebackene Waffel❤️</figcaption>
+        </figure>
+
+        <figure class="sticker tilt-1">
+          <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+          <img src="bilder/eis.jpg" alt="Ich beim Eislaufen" />
+          <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+          <figcaption>Ich beim Eislaufen⛸️</figcaption>
+        </figure>
+
+        <figure class="sticker tilt-r">
+          <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+          <img src="bilder/reiten.jpg" alt="Cilia auf einem Pferd" />
+          <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+          <figcaption>Ich auf einem Pferd🐎</figcaption>
+        </figure>
+
+        <figure class="sticker tilt-1">
+          <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+          <img src="bilder/alpaka.jpg" alt="süßes Alpaka" />
+          <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+          <figcaption>2 Alpakas😍</figcaption>
+        </figure>
+
+        <figure class="sticker tilt-r">
+          <!-- ✅ ÄNDERE HIER: Bild-Dateiname + alt-Text -->
+          <img src="bilder/shetlandponys.jpg" alt="2 süße Shettys" />
+          <!-- ✅ ÄNDERE HIER: Bild-Unterschrift -->
+          <figcaption>2 Shettys💘</figcaption>
+        </figure>
+      </div>
+
+      <!-- DANKE -->
+      <section id="danke" class="section">
+        <h2 class="section-title">Das war`s!</h2>
+        <p class="lead">
+          Danke, dass du dir meine erste Webseite bis zum Ende durchgelesen
+          hast. Wenn du mehr über die Haltung von Alpakas erfahren möchtest,
+          klicke
+          <a
+            href="https://welttierschutz.org/alpaka-als-haustier/?gad_source=1&gad_campaignid=23311135858&gbraid=0AAAAAD4CrAVWNzjzy8DlKwPz2J_1JBCYp&gclid=EAIaIQobChMI0cvQ0avCkgMVr01BAh2moSqeEAAYASAAEgKcofD_BwE"
+            >hier</a
+          >
+          oder
+          <a
+            href="https://www.versele-laga.com/de/be/fur-ihr-tier/herbivoren/beratung/alpakas-in-ihrem-garten-halten"
+            >hier</a
+          >. Wenn du ein sehr leckeres Rezept für Cookies haben möchtest, klicke
+          <a
+            href="https://www.chefkoch.de/rezepte/2257651361176625/Subway-Cookies.html"
+            >hier</a
+          >.
+        </p>
+        <p><a class="back-to-top" href="#top">Zurück nach oben ⬆️</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small
+          >© 2026 von Cilia – (fast) alles selbst gebaut mit HTML &amp;
+          CSS.</small
+        >
+      </div>
+    </footer>
+
+    <script>
+      /*
+        ==========================================================
+        ✅ ÄNDERE HIER: Deine Einstellungen
+        ==========================================================
+        1) FAVORITE_EMOJI: Welches Emoji soll überall benutzt werden?
+        2) RAIN_SETTINGS: Wie stark soll es regnen?
+      */
+
+      // 1) Dein Emoji (einfach austauschen!)
+      const FAVORITE_EMOJI = "🐴"; // z.B. "🐏" oder "🦙" oder "😽"
+
+      // 2) Regen-Stärke (probier mal andere Zahlen!)
+      const RAIN_SETTINGS = {
+        totalTime: 3200, // wie lange es regnet (ms)
+        spawnEvery: 180, // wie oft neue Emojis kommen (größer = weniger)
+        waveCount: 6, // wie viele Emojis pro Welle
+        sizeMin: 46, // Mindestgröße (px)
+        sizeVar: 34, // Zufalls-Extra (px)
+      };
+
+      // Elemente auf der Seite
+      const favEmojiEl = document.getElementById("favEmoji");
+      const nameEmojiEl = document.getElementById("nameEmoji");
+      const rainBtn = document.getElementById("rainBtn");
+
+      // Emoji an 2 Stellen anzeigen
+      favEmojiEl.textContent = FAVORITE_EMOJI;
+      nameEmojiEl.textContent = FAVORITE_EMOJI;
+
+      // Regen (mit Rücksicht auf "Bewegung reduzieren")
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+      let rainOverlay = null;
+      let rainTimer = null;
+
+      function startEmojiRain(emoji) {
+        if (reduceMotion) return;
+
+        if (!rainOverlay) {
+          rainOverlay = document.createElement("div");
+          rainOverlay.className = "emoji-rain";
+          document.body.appendChild(rainOverlay);
+        }
+
+        if (rainTimer) clearInterval(rainTimer);
+
+        const endAt = Date.now() + RAIN_SETTINGS.totalTime;
+
+        function spawnWave() {
+          if (Date.now() > endAt) {
+            clearInterval(rainTimer);
+            rainTimer = null;
+            return;
+          }
+
+          for (let i = 0; i < RAIN_SETTINGS.waveCount; i++) {
+            const drop = document.createElement("span");
+            drop.className = "emoji-drop";
+            drop.textContent = emoji;
+
+            const x = Math.random() * 100;
+            const size =
+              RAIN_SETTINGS.sizeMin + Math.random() * RAIN_SETTINGS.sizeVar;
+            const dur = 1900 + Math.random() * 800;
+            const drift = (Math.random() * 2 - 1) * 110;
+
+            drop.style.left = x + "vw";
+            drop.style.fontSize = size + "px";
+            drop.style.animationDuration = dur + "ms";
+            drop.style.setProperty("--drift", drift + "px");
+
+            drop.addEventListener("animationend", () => drop.remove());
+            rainOverlay.appendChild(drop);
+          }
+        }
+
+        spawnWave();
+        rainTimer = setInterval(spawnWave, RAIN_SETTINGS.spawnEvery);
+      }
+
+      rainBtn.addEventListener("click", () => {
+        startEmojiRain(FAVORITE_EMOJI);
+      });
+    </script>
+  </body>
+</html>
